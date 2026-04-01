@@ -1,0 +1,10 @@
+{
+  "buildCommand": "npm run build",
+  "installCommand": "npm install",
+  "framework": "nextjs",
+  "env": {
+    "OPENROUTER_API_KEY": {
+      "description": "Your OpenRouter API key from https://openrouter.ai/keys"
+    }
+  }
+}
